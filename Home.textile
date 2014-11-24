@@ -1,15 +1,15 @@
 Radiant is a no-fluff, open source content management system designed for small teams. It is similar to Textpattern or MovableType, but is a general purpose content management system (not just a blogging engine).
 
-# "Installation":#install
-# "The Basics":#basics
+# "Installation":#installation
+# "The Basics":#the-basics
 # "Extensions":#extensions
-# "How Tos":#howto
-# "Upgrading a Radiant site to a new version":#upgrading
+# "How Tos":#how-tos
+# "Upgrading a Radiant site to a new version":#upgrading-a-radiant-site-to-a-new-version
 # "Troubleshooting":#troubleshooting
-# "Getting Help":#help
-# "Radiant in Action":#users
-# "Radiant Pros":#pros
-# "Developers":#dev
+# "Getting Help":#getting-help
+# "Radiant in Action":#radiant-in-action
+# "Radiant Pros":#radiant-pros
+# "Developers":#developers
 # "Releases":#releases
 
 h2. <a name="wiki-install"></a>Installation
