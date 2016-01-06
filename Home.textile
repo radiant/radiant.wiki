@@ -62,7 +62,7 @@ h2(#basics). The Basics
 ** [[Tags that Work with Collections]]
 ** [[Conditional Tags]]
 ** [[Using the Header Tag]]
-** [[Tag Reference|Radius Tag Reference]]
+** [[Tag Reference|Radiant Tag Reference]]
 * *[[Customizing the Admin UI]]* - see also: [[Settings Extension]]
 ** [[Custom File Not Found Page]] (404 response)
 ** [[Additional Configuration Options]]
