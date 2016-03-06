@@ -21,7 +21,7 @@ rvm use --create 1.9.3@project-name
 gem install radiant --pre --no-ri --no-rdoc # installs Radiant 1.0 RC4
 
 # create a new radiant project
-radiant ~/project-name
+radiantcms ~/project-name
 cd ~/project-name
 bundle install
 bundle exec rake db:bootstrap
